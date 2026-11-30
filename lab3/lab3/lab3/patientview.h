@@ -15,6 +15,12 @@ public:
     explicit PatientView(QWidget *parent = nullptr);
     ~PatientView();
 
+private slots:
+    void on_btadd_clicked();
+
+
+signals:
+    void goPatientEditView();
 private:
     Ui::PatientView *ui;
 };
