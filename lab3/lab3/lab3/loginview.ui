@@ -102,7 +102,11 @@
             </widget>
            </item>
            <item>
-            <widget class="QLineEdit" name="inputPassword"/>
+            <widget class="QLineEdit" name="inputPassword">
+             <property name="echoMode">
+              <enum>QLineEdit::EchoMode::Password</enum>
+             </property>
+            </widget>
            </item>
           </layout>
          </item>

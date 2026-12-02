@@ -19,6 +19,11 @@ public:
 private:
     Ui::PatientEditView *ui;
     QDataWidgetMapper *dataMapper;
+signals:
+    void goPreviousView();
+private slots:
+    void on_btsave_clicked();
+    void on_btconceal_clicked();
 };
 
 #endif // PATIENTEDITVIEW_H

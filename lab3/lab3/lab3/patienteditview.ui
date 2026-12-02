@@ -29,25 +29,12 @@
    </item>
    <item>
     <layout class="QGridLayout" name="gridLayout">
-     <item row="2" column="0" colspan="3">
-      <widget class="QLabel" name="label_3">
+     <item row="0" column="0" colspan="3">
+      <widget class="QLabel" name="label">
        <property name="text">
-        <string>       身份证：</string>
+        <string>             ID：</string>
        </property>
       </widget>
-     </item>
-     <item row="2" column="3" colspan="2">
-      <widget class="QLineEdit" name="creditEdit"/>
-     </item>
-     <item row="7" column="0" colspan="3">
-      <widget class="QLabel" name="label_8">
-       <property name="text">
-        <string>       手机号：</string>
-       </property>
-      </widget>
-     </item>
-     <item row="7" column="3" colspan="2">
-      <widget class="QLineEdit" name="phoneEdit"/>
      </item>
      <item row="4" column="0" colspan="3">
       <widget class="QLabel" name="label_5">
@@ -59,32 +46,13 @@
      <item row="4" column="3" colspan="2">
       <widget class="QDateEdit" name="dateEdit"/>
      </item>
-     <item row="1" column="3" colspan="2">
-      <widget class="QLineEdit" name="nameEdit"/>
-     </item>
-     <item row="0" column="3" colspan="2">
-      <widget class="QLineEdit" name="IDEdit"/>
-     </item>
-     <item row="3" column="3" colspan="2">
-      <widget class="QLineEdit" name="sexEdit"/>
-     </item>
      <item row="5" column="3" colspan="2">
       <widget class="QSpinBox" name="heightEdit"/>
      </item>
-     <item row="6" column="3" colspan="2">
-      <widget class="QSpinBox" name="heavyEdit"/>
-     </item>
-     <item row="0" column="0" colspan="3">
-      <widget class="QLabel" name="label">
+     <item row="5" column="0" colspan="3">
+      <widget class="QLabel" name="label_6">
        <property name="text">
-        <string>             ID：</string>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="0" colspan="3">
-      <widget class="QLabel" name="label_2">
-       <property name="text">
-        <string>          姓名：</string>
+        <string>          身高：</string>
        </property>
       </widget>
      </item>
@@ -95,17 +63,59 @@
        </property>
       </widget>
      </item>
-     <item row="5" column="0" colspan="3">
-      <widget class="QLabel" name="label_6">
+     <item row="2" column="3" colspan="2">
+      <widget class="QLineEdit" name="creditEdit"/>
+     </item>
+     <item row="0" column="3" colspan="2">
+      <widget class="QLineEdit" name="IDEdit"/>
+     </item>
+     <item row="7" column="0" colspan="3">
+      <widget class="QLabel" name="label_8">
        <property name="text">
-        <string>          身高：</string>
+        <string>       手机号：</string>
        </property>
       </widget>
+     </item>
+     <item row="1" column="0" colspan="3">
+      <widget class="QLabel" name="label_2">
+       <property name="text">
+        <string>          姓名：</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="0" colspan="3">
+      <widget class="QLabel" name="label_3">
+       <property name="text">
+        <string>       身份证：</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="3" colspan="2">
+      <widget class="QLineEdit" name="nameEdit"/>
+     </item>
+     <item row="7" column="3" colspan="2">
+      <widget class="QLineEdit" name="phoneEdit"/>
+     </item>
+     <item row="6" column="3" colspan="2">
+      <widget class="QSpinBox" name="heavyEdit"/>
+     </item>
+     <item row="3" column="3" colspan="2">
+      <widget class="QLineEdit" name="sexEdit"/>
      </item>
      <item row="6" column="0" colspan="3">
       <widget class="QLabel" name="label_7">
        <property name="text">
         <string>          体重：</string>
+       </property>
+      </widget>
+     </item>
+     <item row="8" column="3">
+      <widget class="QLineEdit" name="createtimeEdit"/>
+     </item>
+     <item row="8" column="0" colspan="3">
+      <widget class="QLabel" name="label_9">
+       <property name="text">
+        <string>    创建时间：</string>
        </property>
       </widget>
      </item>
