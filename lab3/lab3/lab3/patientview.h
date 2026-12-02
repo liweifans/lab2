@@ -19,8 +19,14 @@ private slots:
     void on_btadd_clicked();
 
 
+    void on_btfind_clicked();
+
+    void on_btdelete_clicked();
+
+    void on_btedit_clicked();
+
 signals:
-    void goPatientEditView();
+    void goPatientEditView(int idx);
 private:
     Ui::PatientView *ui;
 };

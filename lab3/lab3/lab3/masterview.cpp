@@ -1,6 +1,7 @@
 #include "masterview.h"
 #include "./ui_masterview.h"
 #include <QDebug>
+#include "idatabase.h"
 
 MasterView::MasterView(QWidget *parent)
     : QWidget(parent)
@@ -11,6 +12,8 @@ MasterView::MasterView(QWidget *parent)
     this->setWindowFlag(Qt::FramelessWindowHint);
 
     goLoginView();
+
+    IDatabase::getInstance();
 }
 
 MasterView::~MasterView()
@@ -29,6 +32,7 @@ void MasterView::goLoginView()
     ui->labelTitle->setText(loginView->windowTitle());
 
     connect(loginView, SIGNAL(loginSuccess()), this, SLOT(goWelcomView()));
+
 
 }
 
@@ -64,10 +68,10 @@ void MasterView::goDepartmentView()
 
 }
 
-void MasterView::goPatientEditView()
+void MasterView::goPatientEditView(int rowNo)
 {
     qDebug() << "goPatientEditView";
-    patientEditView = new PatientEditView(this);
+    patientEditView = new PatientEditView(this,rowNo);
     pushWidgetToStackView(patientEditView);
 
 }
@@ -78,7 +82,7 @@ void MasterView::goPatientView()
     patientView = new PatientView(this);
     pushWidgetToStackView(patientView);
 
-    connect(patientView, SIGNAL(goPatientEditView()), this, SLOT(goPatientEditView()));
+    connect(patientView, SIGNAL(goPatientEditView(int)), this, SLOT(goPatientEditView(int)));
 
 }
 
