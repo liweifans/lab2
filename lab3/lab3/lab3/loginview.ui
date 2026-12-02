@@ -82,7 +82,7 @@
             </widget>
            </item>
            <item>
-            <widget class="QLineEdit" name="inputUseruame"/>
+            <widget class="QLineEdit" name="inputUsername"/>
            </item>
           </layout>
          </item>
